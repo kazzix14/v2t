@@ -1,0 +1,21 @@
+[package]
+name = "video-ocr-index"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "2"
+rayon = "1"
+indicatif = { version = "0.17", features = ["rayon"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+leptess = "0.14"
+tesseract-plumbing = "0.8"
+walkdir = "2"
+
+[dev-dependencies]
+tempfile = "3"
